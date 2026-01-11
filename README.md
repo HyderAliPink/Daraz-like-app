@@ -1,6 +1,15 @@
 # React + Vite
 
+I used buttons from a library https://uiverse.io/
+I used https://daisyui.com/ for cards styling.
+for responsiveness i used https://flowbite.com/docs
+
+
+
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+
+
 
 Currently, two official plugins are available:
 
