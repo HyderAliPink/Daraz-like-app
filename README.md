@@ -28,7 +28,8 @@ This project leverages a mix of modern CSS frameworks and community-driven compo
 ---
 
 ## 📦 Installation & Setup
+```npm i```
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+   git clone https://github.com/HyderAliPink/Daraz-like-app.git
