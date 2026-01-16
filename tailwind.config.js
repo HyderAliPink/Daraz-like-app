@@ -1,12 +1,11 @@
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
-    "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}",
-  ],
-  darkMode: 'selector', 
-  theme: {
-    extend: {},
-  },
-  plugins: [],
+  "./index.html",
+  "./src/**/*.{js,ts,jsx,tsx}",
+  "node_modules/flowbite-react/**/*.{js,jsx,ts,tsx}",
+],
+  
+  plugins: [require("flowbite/plugin")]
+
 }
